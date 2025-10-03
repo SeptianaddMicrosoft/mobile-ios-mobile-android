@@ -1,0 +1,1 @@
+npx create-expo-app mobile-todo-appcd mobile-todo-appnpm install
